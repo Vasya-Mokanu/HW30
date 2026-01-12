@@ -1,0 +1,27 @@
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    animation-name: movebox;
+    animation-duration: 3000ms;
+    animation-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1);
+    animation-iteration-count: infinite;
+    /* animation-direction: alternate; */
+}
+@keyframes movebox{
+    0%{
+background-color: red;
+    }
+    25%{
+        background-color: blue;
+transform: translate(0, 200px);
+    }
+    50%{
+        background-color: green;
+        transform: translate(200px, 200px);
+    }
+    75%{
+        background-color: yellow;
+        transform: translate(200px, 0);
+    }
+}
